@@ -1,4 +1,4 @@
-# 📊 SalesTask - Sistema de Gestão de Tarefas para Vendas
+# 📊 SalesTask - Sistema de gestão de tarefas para vendas
 
 <div align="center">
 
@@ -437,7 +437,7 @@ Agradecemos a todos que contribuíram para este projeto:
 ![SalesTask](https://img.shields.io/badge/Made%20with-❤️-red?style=for-the-badge)
 ![SalesTask](https://img.shields.io/badge/For-Sales%20Teams-blue?style=for-the-badge)
 
-**Edemir de Carvalho Rodrigues**
+**Desenvolvido por Edemir de Carvalho Rodrigues**
 
 </div>
 

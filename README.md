@@ -437,7 +437,7 @@ Agradecemos a todos que contribuíram para este projeto:
 ![SalesTask](https://img.shields.io/badge/Made%20with-❤️-red?style=for-the-badge)
 ![SalesTask](https://img.shields.io/badge/For-Sales%20Teams-blue?style=for-the-badge)
 
-**© 2024 SalesTask. Todos os direitos reservados.**
+**Edemir de Carvalho Rodrigues**
 
 </div>
 
